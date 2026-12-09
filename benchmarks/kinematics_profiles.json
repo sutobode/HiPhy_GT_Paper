@@ -1,0 +1,30 @@
+{
+  "A_Fast_RMG": {
+    "label": "Profile A (Fast RMG)",
+    "gamma_row": 1.2,
+    "gamma_bay": 2.5,
+    "gamma_acc": 20.0,
+    "gamma_pd": 30.0
+  },
+  "B_Standard": {
+    "label": "Profile B (Standard)",
+    "gamma_row": 1.2,
+    "gamma_bay": 3.5,
+    "gamma_acc": 40.0,
+    "gamma_pd": 30.0
+  },
+  "C_Heavy_RTG": {
+    "label": "Profile C (Heavy RTG)",
+    "gamma_row": 1.2,
+    "gamma_bay": 5.0,
+    "gamma_acc": 80.0,
+    "gamma_pd": 30.0
+  },
+  "D_Slow_Trolley": {
+    "label": "Profile D (Slow Trolley)",
+    "gamma_row": 3.0,
+    "gamma_bay": 3.5,
+    "gamma_acc": 40.0,
+    "gamma_pd": 30.0
+  }
+}
